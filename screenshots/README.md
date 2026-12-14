@@ -60,6 +60,10 @@ Review any new or updated screenshots before publishing.
 
 ## Preferences
 - [General settings](Preferences/general.png)
+- [Change Password / Account security](Preferences/change-password.png)
+- [Change main password form](Preferences/change-password-form.png)
+- [Two-factor authentication setup](Preferences/two-factor-setup.png)
+- [Create app password](Preferences/create-app-password.png)
 - [Bridge Safety phishing, tag color, and Rspamd options](Preferences/bridge-safety-options.png)
 - [Accounts](Preferences/accounts.png)
 - [Mail settings](Preferences/mail.png)
@@ -98,3 +102,4 @@ Review any new or updated screenshots before publishing.
 - [Search folder properties](Folders/search-folder-properties.png)
 - [Junk properties dialog](Folders/junk-properties.png)
 - [Junk retention and disposal](Folders/junk-retention.png)
+- [Trash Discard folder retention and disposal](Folders/trash-discard-properties.png)
